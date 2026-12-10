@@ -1,0 +1,27 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# datasets and images stay out of the repository
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.bmp
+# ...except small figures we choose to publish
+!docs/figures/**
+
+# model files and training runs
+*.pt
+*.pth
+runs/
+
+# editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

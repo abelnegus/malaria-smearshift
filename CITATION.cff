@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Quality-Aware Training for Reliable Malaria Parasite Detection Across Microscopy Image Sources"
+type: software
+authors:
+  - family-names: "Negus"
+    given-names: "Abel"
+  - family-names: "Mulugeta"
+    given-names: "Yohannes"
+version: "0.1.0"
+date-released: "2026-12-10"
+license: MIT
+# repository-code: "https://github.com/<user>/malaria-smearshift"  # add after creating the repo

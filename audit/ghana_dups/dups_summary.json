@@ -1,0 +1,9 @@
+{
+  "n_images": 3045,
+  "candidates": 20810,
+  "duplicate_pairs": 5992,
+  "n_clusters": 911,
+  "n_multi_image_clusters": 543,
+  "images_in_multi_image_clusters": 2677,
+  "largest_cluster": 24
+}
